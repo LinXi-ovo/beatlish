@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beatlish · 英语音游</title><link rel="stylesheet" href="style.css"><script defer src="game.js"></script>
+<header><b>▥ &nbsp; BEATLISH<span>.</span></b><button id="mute" aria-pressed="false">♫ 音乐开启</button></header>
+<main><section class="intro"><p class="eyebrow">英语节奏练习</p><h1>单词<span>上拍。</span></h1>
+<p>看英文，选词义。音符抵达判定线时，击中正确的轨道。</p>
+<div class="tracks"><button data-track="0" aria-pressed="true"><i>☀</i><strong>Daybreak<small>日常词汇 · 92 BPM</small></strong></button><button data-track="1" aria-pressed="false"><i>✦</i><strong>Night Shift<small>进阶词汇 · 116 BPM</small></strong></button></div>
+<div class="controls"><button id="start">开始演奏 &nbsp; ▶</button><button id="pause" disabled>暂停</button></div>
+<p class="tip">键盘 D / F / J / K，或点击轨道按键</p></section>
+<section class="game" aria-label="演奏区">
+<div class="hud"><label>分数<strong id="score">00000</strong></label><label>连击<strong id="combo">0</strong></label><label>进度<strong id="progress">0 / 12</strong></label></div>
+<div class="prompt"><div id="feedback" role="status">准备就绪</div><strong id="word" lang="en">Ready?</strong></div>
+<div id="board"><div class="line"></div><div id="notes" aria-hidden="true"></div><div id="result" hidden><h2>演奏结束</h2><p id="summary"></p><ul id="review"></ul></div></div>
+<div id="keys"><button data-lane="0"><kbd>D</kbd><span>—</span></button><button data-lane="1"><kbd>F</kbd><span>—</span></button><button data-lane="2"><kbd>J</kbd><span>—</span></button><button data-lane="3"><kbd>K</kbd><span>—</span></button></div>
+</section></main></html>
